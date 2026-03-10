@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Kudo Scoreboard Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="anuncio-ganador" class="oculto">
+        <h1 id="texto-ganador"></h1>
+        <button onclick="location.reload()">NUEVA PELEA</button>
+    </div>
+
+    <div class="contenedor-reloj">
+        <div class="reloj" id="display-reloj">03:00</div>
+        <div class="controles-tiempo">
+            <input type="number" id="min-input" value="3">
+            <button onclick="toggleTimer()" id="btn-play">INICIAR</button>
+            <button onclick="resetTimer()">RESET</button>
+        </div>
+    </div>
+
+    <main>
+        <section class="seccion blanco">
+            <h2>SHIRO</h2>
+            <div class="puntos" id="pts-shiro">0</div>
+            <div class="contenedor-controles">
+                <div class="grid-botones">
+                    <button onclick="sumar('shiro', 1)">KOKA</button>
+                    <button onclick="sumar('shiro', 2)">YUKO</button>
+                    <button onclick="sumar('shiro', 4)">WAZA</button>
+                </div>
+                <div class="grid-hansoku">
+                    <button onclick="falta('shiro', 1)">H-1</button>
+                    <button onclick="falta('shiro', 2)">H-2</button>
+                    <button onclick="falta('shiro', 3)">H-3</button>
+                </div>
+                <button class="btn-ippon" onclick="finalizar('shiro')">IPPON</button>
+            </div>
+        </section>
+
+        <section class="seccion azul">
+            <h2>AO</h2>
+            <div class="puntos" id="pts-ao">0</div>
+            <div class="contenedor-controles">
+                <div class="grid-botones">
+                    <button onclick="sumar('ao', 1)">KOKA</button>
+                    <button onclick="sumar('ao', 2)">YUKO</button>
+                    <button onclick="sumar('ao', 4)">WAZA</button>
+                </div>
+                <div class="grid-hansoku">
+                    <button onclick="falta('ao', 1)">H-1</button>
+                    <button onclick="falta('ao', 2)">H-2</button>
+                    <button onclick="falta('ao', 3)">H-3</button>
+                </div>
+                <button class="btn-ippon" onclick="finalizar('ao')">IPPON</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
