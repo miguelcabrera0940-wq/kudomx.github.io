@@ -1,2 +1,2 @@
 # kudomx.github.io
-Contador de puntos kudo 
+Kudo points counter Yucatan 
